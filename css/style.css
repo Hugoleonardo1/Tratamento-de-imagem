@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(../img/img_5terre.jpg);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.titulo{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    background-color: rgb(254, 131, 0);
+    width: 100%;
+    height: 100px;
+    color: white;
+}
+.tres-prima{
+    padding: 10px;
+    gap: 15px;
+    display: flex;
+}
+.tres-ultima{
+    padding: 10px;
+    gap: 15px;
+    display: flex;
+}
+.pai{
+    margin-top: 5px;
+    gap: 10px;
+    
+}
+.quadrado1 {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 300px;
+    height: 400px;
+    background-color: rgb(201, 191, 191);
+}
+.buba{
+    height: 300px;
+    width: 300px;
+    filter: blur(5px);
+}
+.quadrado2{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 300px;
+    height: 400px;
+    background-color: rgb(201, 191, 191);
+}
+.sq{
+    height: 300px;
+    width: 300px;
+    filter: brightness(0%);
+}
+.quadrado3{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 300px;
+    height: 400px;
+    background-color: rgb(201, 191, 191);
+}
+.passaro{
+    height: 300px;
+    width: 300px;
+    filter: contrast(0%);
+}
+.quadrado4{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 300px;
+    height: 400px;
+    background-color: rgb(201, 191, 191);
+}
+.pikachu{
+    height: 300px;
+    width: 300px;
+    filter: drop-shadow(3px 3px 3px #000);
+}
+.quadrado5{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 300px;
+    height: 400px;
+    background-color: rgb(201, 191, 191);
+}
+.tatu{
+    height: 300px;
+    width: 300px;
+    filter: grayscale(100%);
+}
+.quadrado6{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 300px;
+    height: 400px;
+    background-color: rgb(201, 191, 191);
+}
+.bolinha{
+    height: 300px;
+    width: 300px;
+    filter: invert(100%);
+}
+.total{
+    display: flex;
+    justify-content: center;
+}
+p{
+    font-size: 20px;
+}
+.mix{
+    mix-blend-mode: screen;
+}
+.mask1{
+    clip-path: circle();
+    width: 100px;
+}
+.mash1{
+    width: 100%;
+}
+.texto-imagem{
+    font-weight: 900;
+    font-size: 6rem;
+    text-transform: uppercase;
+    background-image: url(../img/img_5terre.jpg);
+    background-clip: text;
+    -webkit-background-clip: text;
+    background-size: cover;
+    background-position: center;
+     color: transparent;
+    
+}
+.fundo-vidro{
+    background-color: rgba(159, 192, 192, 0.5);
+    width: 300px;
+    height: 300px;
+    backdrop-filter: blur(6px);
+}
+
